@@ -1,0 +1,9 @@
+quantity,value
+contracts_in_E,110
+signed_before_strike,102
+of_which_first_exposed_day_2026_09_10,102
+contracts_with_baseline_jump_on_first_exposed_day,32
+max_abs_diff_Delta_independent_vs_saved,0
+mean_delay_saved,2.65954799541376
+mean_delay_independent,2.65954799541376
+mean_delay_without_first_exposed_day,2.42780812712575

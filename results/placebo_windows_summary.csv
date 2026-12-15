@@ -1,0 +1,2 @@
+windows,HR_min,HR_q25,HR_median,HR_q75,HR_max,at_or_below_strike,significant_5pct,significant_below_1,significant_above_1,log_distance_at_least_strike,sd_log_HR,windows_2025,at_or_below_strike_2025,significant_2025,HR_G_min,HR_G_max
+42,0.104457026434789,0.806496334260849,1.01643060578666,1.38145995628233,2.82514930554016,7,13,4,9,9,0.600889221194055,28,3,9,0.540530894063352,0.582408084530305

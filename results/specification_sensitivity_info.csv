@@ -1,0 +1,2 @@
+max_diff_poisson_breslow,obs_poisson,obs_cloglog,rows,cells_with_registration,converged_poisson,converged_cloglog,wald_weekday_p,M2_iter
+9.06660775346069e-08,54289,54253,200903,1815,TRUE,TRUE,0.00589532368694293,4

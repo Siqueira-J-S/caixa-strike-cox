@@ -1,0 +1,15 @@
+# Confidential input data: only the description of the expected files is published
+data/*
+!data/README.md
+
+# Contract-level outputs and the key between development names and codes
+results/private/
+
+# R and Python by-products
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
