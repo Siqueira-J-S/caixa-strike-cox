@@ -1,6 +1,6 @@
 # Caixa employees' strike and time to registration of housing finance contracts
 
-Code for the paper *Greve dos funcionários da Caixa Econômica Federal e tempo até o registro de contratos de financiamento habitacional: uma aplicação do modelo de Cox com covariáveis dependentes do tempo* (Strike of Caixa Econômica Federal employees and time to registration of housing finance contracts: an application of the Cox model with time-dependent covariates), a course paper for EST5507 – Modelos de Regressão (Regression Models), December 2026. The paper is written in Portuguese; the code, outputs and figures in this repository are in English.
+Code for the paper *Greve dos funcionários da Caixa Econômica Federal e tempo até o registro de contratos de financiamento habitacional: uma aplicação do modelo de Cox com covariáveis dependentes do tempo* (Strike of Caixa Econômica Federal employees and time to registration of housing finance contracts: an application of the Cox model with time-dependent covariates), a course paper for EST5507 – Modelos de Regressão (Regression Models), December 2026. The paper is available in Portuguese (original version) and in English in [`paper/`](paper); the code, outputs and figures in this repository are in English.
 
 **Authors:** Natália Mariani Ferreira Muller and Jonas Santos Siqueira.
 
@@ -18,11 +18,26 @@ This study investigates the association between the strike of Caixa Econômica F
 03_checks.R                time convention of the mean delay; proportional hazards for the two
                            stratification variables
 04_figures.py              Figures 1 to 5
+paper/                     the paper in English (paper_en.pdf) and in Portuguese (paper_pt.pdf)
 data/README.md             description of the input files (the data are not included)
 results/                   outputs of the scripts (CSV) and R session information
 figures/                   Figures 1 to 5 (PDF and PNG), blue-orange palette
 figures/original_palette/  the same figures in the original palette
 ```
+
+## Paper
+
+- [`paper/paper_en.pdf`](paper/paper_en.pdf): English version.
+- [`paper/paper_pt.pdf`](paper/paper_pt.pdf): Portuguese version (original).
+
+The section "Data and code" of the paper refers to the original (Portuguese) script names, which correspond to the files in this repository as follows:
+
+| Name in the paper | File in this repository |
+|---|---|
+| `secao4_analise.R` | `01_main_analysis.R` |
+| `revisao_analises.R` | `02_additional_analyses.R` |
+| `verifica_atraso.R`, `verifica_estratos.R` | `03_checks.R` |
+| `secao4_figuras.py`, `revisao_figuras.py` | `04_figures.py` |
 
 ## Data
 
@@ -65,6 +80,8 @@ Notes on reproducibility:
 
 ## Outputs and the paper
 
+Tables and figures are numbered in the same way in both versions of the paper.
+
 | Paper | Files in `results/` | Script |
 |---|---|---|
 | Table 1 (study variables) | `descriptives.csv`, `business_day_check.csv` | 01 |
@@ -90,4 +107,4 @@ The code in this repository was developed with the assistance of an artificial i
 
 ## Citation
 
-Muller, N. M. F.; Siqueira, J. S. (2026). *Greve dos funcionários da Caixa Econômica Federal e tempo até o registro de contratos de financiamento habitacional: uma aplicação do modelo de Cox com covariáveis dependentes do tempo*. Course paper, EST5507 – Modelos de Regressão.
+Muller, N. M. F.; Siqueira, J. S. (2026). *Greve dos funcionários da Caixa Econômica Federal e tempo até o registro de contratos de financiamento habitacional: uma aplicação do modelo de Cox com covariáveis dependentes do tempo*. Course paper, EST5507 – Modelos de Regressão. English version: *Strike of Caixa Econômica Federal employees and time to registration of housing finance contracts: an application of the Cox model with time-dependent covariates*.
